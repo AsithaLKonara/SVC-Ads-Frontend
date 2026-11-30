@@ -26,6 +26,33 @@ export function generateWebSiteSchema() {
   };
 }
 
+export function generateRealEstateAgentSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    name: siteConfig.organization.name,
+    legalName: siteConfig.organization.legalName,
+    url: siteConfig.url,
+    logo: `${siteConfig.url}${siteConfig.organization.logo}`,
+    image: `${siteConfig.url}${siteConfig.defaultImage}`,
+    description: siteConfig.description,
+    address: {
+      "@type": "PostalAddress",
+      addressCountry: "LK",
+      addressRegion: "Western Province",
+      addressLocality: "Colombo",
+    },
+    areaServed: {
+      "@type": "Country",
+      name: "Sri Lanka",
+    },
+    currenciesAccepted: "LKR, USD",
+    paymentAccepted: "Cash, Bank Transfer",
+    priceRange: "$$$$",
+    sameAs: siteConfig.social,
+  };
+}
+
 export function generateBreadcrumbSchema(items: { name: string; url: string }[]) {
   return {
     "@context": "https://schema.org",

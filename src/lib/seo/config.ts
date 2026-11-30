@@ -1,6 +1,17 @@
+const getBaseUrl = (): string => {
+  const envUrl = process.env.NEXT_PUBLIC_BASE_URL;
+  if (envUrl && envUrl.includes("lakland.lk")) {
+    return envUrl.replace(/\/$/, "");
+  }
+  if (process.env.NODE_ENV === "production" && (!envUrl || envUrl.includes("railway.app"))) {
+    return "https://lakland.lk";
+  }
+  return (envUrl || "http://localhost:3000").replace(/\/$/, "");
+};
+
 export const siteConfig = {
   name: "LAKLAND REALITY",
-  url: process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000",
+  url: getBaseUrl(),
   description: "Commercially Valuable Lands and Properties in Sri Lanka. Invest Today. Build Tomorrow.",
   locale: "en_LK",
 
