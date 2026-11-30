@@ -46,6 +46,9 @@ export function generateSeoMetadata({
     alternates: {
       canonical: finalUrl,
     },
+    verification: {
+      google: siteConfig.googleSiteVerification,
+    },
     robots: {
       index: !noIndex,
       follow: !noIndex,

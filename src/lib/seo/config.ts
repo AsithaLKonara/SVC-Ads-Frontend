@@ -30,6 +30,8 @@ export const siteConfig = {
   
   defaultImage: "/logo.JPG",
   
+  googleSiteVerification: "kPvPD6hCeYIgWu7dba9Lf7-k7SwwQ_ihe72UMuuMnV0",
+  
   keywords: [
     "Sri Lanka Lands",
     "Sri Lanka Properties",
