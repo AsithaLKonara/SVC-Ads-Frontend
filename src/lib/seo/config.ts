@@ -1,11 +1,5 @@
 const getBaseUrl = (): string => {
   const envUrl = process.env.NEXT_PUBLIC_BASE_URL;
-  if (envUrl && envUrl.includes("lakland.lk")) {
-    return envUrl.replace(/\/$/, "");
-  }
-  if (process.env.NODE_ENV === "production" && (!envUrl || envUrl.includes("railway.app"))) {
-    return "https://lakland.lk";
-  }
   return (envUrl || "http://localhost:3000").replace(/\/$/, "");
 };
 
