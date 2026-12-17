@@ -88,6 +88,7 @@ export default async function Footer() {
           <div>
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">Help</h3>
             <ul className="flex flex-col gap-3">
+              <li><Link href="/about" className="text-sm hover:text-gold-400 transition-colors">About Us</Link></li>
               <li><Link href="/how-it-works" className="text-sm hover:text-gold-400 transition-colors">How It Works</Link></li>
               <li><Link href="/safety" className="text-sm hover:text-gold-400 transition-colors">Safety Tips</Link></li>
               <li><Link href="/faq" className="text-sm hover:text-gold-400 transition-colors">FAQ</Link></li>
